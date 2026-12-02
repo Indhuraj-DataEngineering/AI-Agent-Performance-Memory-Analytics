@@ -465,3 +465,7 @@ GROUP BY action_type;
 SHOW FULL TABLES
 WHERE Table_type = 'VIEW';
 
+
+GROUP BY outcome
+ORDER BY average_states;
+
